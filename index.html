@@ -7,32 +7,240 @@
     <title>HTML Tutorial: 694259019</title>
     <!-- internal style sheet -->
     <style>
-        .color-heading {
-            color: rgb(4, 24, 202);
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+
+            margin: 10px 50px;
+
+        }
+
+        h1 {
+            color: red;
+            font-size: 48px;
+
+        }
+
+        h2 {
+            color: blue;
+        }
+
+        .subtitle-color {
+            color: gold;
+        }
+
+        pre {
+            background-color: bisque;
+            /*border: 3px solid black;*/
+            border-left: 3px solid black;
+            border-radius: 10px;
+
+            padding: 20px 0 0 0;
+
+        }
+
+        footer {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
         }
     </style>
+
 </head>
 
 <body>
-    <h1 class="color-heading">HTML Tutorial by Raviwan Kheadi</h1>
+    <h1 id="top">HTML Tutorial by Raviwan Kheadi</h1>
     <p>Welcome to the HTML tutorial. Click on the topics below to start learning:</p>
-    <h2 class="color-heading">topics </h2>
+
     <!-- <h2 style="color: rgb(4, 24, 202);">topics </h2> -->
+
+    <!-- หัวเรื่องเมนู -->
+    <h2>topics</h2>
     <ul>
-        <li>Introduction to HTML</li>
-        <li>HTML Document Structure</li>
-        <li>Heading</li>
-        <li>Paragraph</li>
-        <li>Text Formatting</li>
-        <li>Creating Links</li>
-        <li>Lists (Ordered and Unordered)</li>
-        <li>Adding Images</li>
-        <li>Creating Tables</li>
-        <li>HTML Forms</li>
-        <li>Embedding Multimedia (Audio & Video)</li>
-        <li>Semantic HTML</li>
-        <li>Workshop</li>
+        <li><a href="#Introduction">Introduction to HTML</a></li>
+        <li><a href="#Structure">HTML Document Structure</a></li>
+        <li><a href="#Heading">Heading</a></li>
+        <li><a href="#Paragraph">Paragraph</a></li>
+        <li><a href="#TextFormatting">Text Formatting</a></li>
+        <li><a href="#CreatingLinks">Creating Links</a></li>
+        <li><a href="#Lists">Lists (Ordered and Unordered)</a></li>
+        <li><a href="#Images">Adding Images</a></li>
+        <li><a href="#Tables">Creating Tables</a></li>
+        <li><a href="#Forms">HTML Forms</a></li>
+        <li><a href="#Multimedia">Embedding Multimedia (Audio & Video)</a></li>
+        <li><a href="#SemanticHTML">Semantic HTML</a></li>
+        <li><a href="#Workshops">Workshop</a></li>
     </ul>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 1  -->
+    <h2 id="Introduction" class="subtitle-color">Introduction to HTML</h2>
+    <pre>
+        - HTML stands for Hyper Text Markup Language
+        - HTML is the standard markup language for creating Web pages
+        - HTML describes the structure of a Web page
+        - HTML consists of a series of elements
+        - HTML elements tell the browser how to display the content
+        - HTML elements are represented by tags
+        - HTML tags label pieces of content such as "heading", "paragraph", "table", and so on
+        - Browsers do not display the HTML tags, but use them to render the content of the page
+        - HTML can embed programs written in a scripting language such as JavaScript, which affects the behavior and
+        content of web pages
+        - HTML is not a programming language, but a markup language
+    </pre>
+
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 2  -->
+    <h2 id="Structure" class="subtitle-color">HTML Document Structure</h2>
+    <p>An HTML document has the following basic structure...</p>
+    <pre>
+        คำอธิบาย:
+        &lt;!DOCTYPE html>: ระบุว่าเป็นเอกสาร HTML5
+        &lt;html&gt;: เป็นรากของเอกสาร HTML ทั้งหมด
+    
+        &lt;head&gt;: ส่วนที่ใช้เก็บข้อมูลเมตา เช่น &lt;title&gt; ชื่อหน้าเว็บ
+    
+        &lt;body&gt;: ส่วนที่จะแสดงผลบนหน้าเว็บ
+            องค์ประกอบส าคัญของ HTML
+            แท็ก (Tags):
+            - แท็กเริ่มต้น (Opening Tag): เช่น &lt;h1&gt;
+                - แท็กปิด (Closing Tag): เช่น &lt;/h1&gt;
+            แอตทริบิวต์ (Attributes): คุณสมบัติของแท็ก
+            - ใช้เพื่อก าหนดคุณสมบัติเพิ่มเติม เช่น href, src, width, height
+    
+            ตัวอย่าง: &lt;h1&gt;Hello, World!&lt;/h1&gt;
+            &lt;img src="image.jpg" alt="A description of the image"&gt;
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 3  -->
+    <h2 id="Heading" class="subtitle-color">Heading</h2>
+    <p>Workshop</p>
+    <pre>
+        HTML headings are defined with the &lt;h1&gt; to &lt;h6&gt; tags...
+        - &lt;h1&gt;: Heading 1
+        - &lt;h2&gt;: Heading 2
+        - &lt;h3&gt;: Heading 3
+        - &lt;h4&gt;: Heading 4
+        - &lt;h5&gt;: Heading 5
+        - &lt;h6&gt;: Heading 6
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 4  -->
+    <h2 id="Paragraph" class="subtitle-color">Paragraph</h2>
+    <p><a href="">Workshop</a></p>
+    <pre>
+        HTML paragraphs are defined with the <p> tag...
+            - &lt;p&gt;: Paragraph
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 5  -->
+    <h2 class="subtitle-color">Text Formatting</h2>
+    <p> </p>
+    <pre> </pre>
+
+
+
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 6  -->
+    <h2 class="subtitle-color">Creating Links</h2>
+    <p> </p>
+    <pre> </pre>
+
+
+
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 7  -->
+    <h2 class="subtitle-color">Lists (Ordered and Unordered)</h2>
+    <p> </p>
+    <pre> </pre>
+
+
+
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 8  -->
+    <h2 class="subtitle-color">Adding Images</h2>
+    <p> </p>
+    <pre> </pre>
+
+
+
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 9  -->
+    <h2 class="subtitle-color">Creating Tables</h2>
+    <p> </p>
+    <pre> </pre>
+
+
+
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 10  -->
+    <h2 class="subtitle-color">HTML Forms</h2>
+    <p> </p>
+    <pre> </pre>
+
+
+
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 11  -->
+    <h2 class="subtitle-color">Embedding Multimedia (Audio & Video)</h2>
+    <p> </p>
+    <pre> </pre>
+
+
+
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <h2 id="Workshops">More My Workshop</h2>
+    <ul>
+        <li>Workshop 01</li>
+        <li>Workshop 02</li>
+        <li>Workshop 03</li>
+
+    </ul>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <footer>
+        <p>&copy; Web Tutorial by Raviwan Kheadi.</p>
+    </footer>
+
+
+
+
+
+
+
+
 </body>
+
+
+
+
 
 </html>
