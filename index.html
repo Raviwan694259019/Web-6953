@@ -20,7 +20,7 @@
         }
 
         h1 {
-            color: red;
+            color: rgb(170, 27, 210);
             font-size: 48px;
 
         }
@@ -49,12 +49,26 @@
             text-align: center;
             padding: 20px;
         }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        ul {
+            list-style-type: disc;
+        }
     </style>
 
 </head>
 
 <body>
-    <h1 id="top">HTML Tutorial by Raviwan Kheadi</h1>
+    <h1 id="top">HTML Tutorial by Raviwan Khiaodi</h1>
     <p>Welcome to the HTML tutorial. Click on the topics below to start learning:</p>
 
     <!-- <h2 style="color: rgb(4, 24, 202);">topics </h2> -->
@@ -123,9 +137,14 @@
 
     <!-- เนื้อหาส่วนที่ 3  -->
     <h2 id="Heading">Heading</h2>
-    <p>Workshop</p>
+    <p>HTML headings are defined with the &lt;h1&gt; to &lt;h6&gt; tags...</p>
+    <div>
+        <a href="w04-1_heading.html">Workshop </a> |
+        <a href="w04-2_heading.html">Workshop </a>
+
+    </div>
     <pre>
-        HTML headings are defined with the &lt;h1&gt; to &lt;h6&gt; tags...
+
         - &lt;h1&gt;: Heading 1
         - &lt;h2&gt;: Heading 2
         - &lt;h3&gt;: Heading 3
@@ -179,7 +198,7 @@
     <h2 id="CreatingLinks">Creating Links</h2>
     <p><a href="">workshop</a></p>
     <pre>
-        HTML links are defined with the <a> tag...
+        HTML links are defined with the &lt;a&gt; tag...
             - &lt;a href="url" target=""&gt;Link text&lt;/a&gt;
             - The href attribute specifies the URL of the page the link goes to
             - The target attribute specifies where to open the linked document
